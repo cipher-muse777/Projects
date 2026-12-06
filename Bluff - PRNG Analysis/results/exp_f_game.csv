@@ -1,0 +1,4 @@
+config,sessions,wins,wrong_predicted_decisions,mean_rounds_to_win,max_rounds_to_win,mean_learning_rounds,rounds_histogram
+unrestricted,1000,1000,0,5.515000,6,1.000000,"{""5"": 485, ""6"": 515}"
+legal_prior,1000,1000,0,5.515000,6,1.000000,"{""5"": 485, ""6"": 515}"
+unrestricted+map,1000,1000,0,5.515000,6,1.000000,"{""5"": 485, ""6"": 515}"

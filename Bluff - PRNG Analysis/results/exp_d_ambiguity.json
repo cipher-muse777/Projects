@@ -1,0 +1,62 @@
+{
+  "counts": [
+    {
+      "n_obs": 2,
+      "next_undetermined_legal_prior": 10368,
+      "next_undetermined_unrestricted": 10368,
+      "tuples": 10368
+    },
+    {
+      "n_obs": 3,
+      "next_undetermined_legal_prior": 0,
+      "next_undetermined_unrestricted": 0,
+      "tuples": 10368
+    },
+    {
+      "n_obs": 4,
+      "next_undetermined_legal_prior": 0,
+      "next_undetermined_unrestricted": 0,
+      "tuples": 10368
+    }
+  ],
+  "examples": {
+    "ambiguous_params_identical_future": {
+      "candidates_first5": [
+        [
+          1,
+          2
+        ],
+        [
+          27,
+          2
+        ]
+      ],
+      "distinct_futures_over_12_steps": 1,
+      "n_candidates": 2,
+      "observed": [
+        2,
+        4,
+        6
+      ],
+      "synthetic": true
+    },
+    "disagreeing_futures": {
+      "alternative_next": 0,
+      "alternative_params": [
+        22,
+        40
+      ],
+      "alternative_reproduces_prefix": true,
+      "n_consistent_candidates": 52,
+      "observed_prefix": [
+        1,
+        10
+      ],
+      "true_next": 39,
+      "true_params": [
+        9,
+        1
+      ]
+    }
+  }
+}
